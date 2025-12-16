@@ -1,0 +1,31 @@
+2025-12-15 22:33:18 START. PID=4811 OKRES=miesiac_2025-12
+2025-12-15 22:33:18 Host osiagnalny (ping): localhost
+2025-12-15 22:33:19 Uwaga: SSH do piotr@localhost nie dziala. Wysylka archiwow bedzie pominieta.
+2025-12-15 22:33:19 Miejsce: szacunek=3230218B, wymagane=3876261B, wolne=4257980416B
+2025-12-15 22:33:19 Katalog okresu: /home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12
+2025-12-15 22:33:19 Start: synchronizacja zrodel.
+2025-12-15 22:33:19 Rsync: /home/piotr/Dokumenty -> /home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12/zasoby_archiwalne/_home_piotr_Dokumenty
+2025-12-15 22:33:19 Rsync: /home/piotr/Pobrane -> /home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12/zasoby_archiwalne/_home_piotr_Pobrane
+2025-12-15 22:33:19 Start: repozytoria git z konfiguracji (URL).
+2025-12-15 22:33:19 Klonowanie repo (URL): git@github.com:ptest2901/zadanie_bash.git -> /home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12/repozytoria/zadanie_bash
+Klonowanie do „/home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12/repozytoria/zadanie_bash”...
+ERROR: Repository not found.
+fatal: Nie można czytać ze zdalnego repozytorium.
+
+Upewnij się, że masz odpowiednie prawa dostępu
+i że repozytorium istnieje.
+2025-12-15 22:33:21 Koniec skryptu. Kod wyjscia=128
+2025-12-15 22:54:42 START. PID=5633 OKRES=miesiac_2025-12
+2025-12-15 22:54:42 Host osiagnalny (ping): localhost
+2025-12-15 22:54:43 Miejsce: szacunek=3230218B, wymagane=3876261B, wolne=4255780864B
+2025-12-15 22:54:43 Katalog okresu: /home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12
+2025-12-15 22:54:43 Start: synchronizacja zrodel.
+2025-12-15 22:54:43 Rsync: /home/piotr/Dokumenty -> /home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12/zasoby_archiwalne/_home_piotr_Dokumenty
+2025-12-15 22:54:43 Rsync: /home/piotr/Pobrane -> /home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12/zasoby_archiwalne/_home_piotr_Pobrane
+2025-12-15 22:54:43 Start: repozytoria git z konfiguracji (URL).
+2025-12-15 22:54:43 Klonowanie repo (URL): git@github.com:ptest2901/zadanie_bash.git -> /home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12/repozytoria/zadanie_bash
+Klonowanie do „/home/piotr/Pulpit/Zadanie_Bash/kopie_biezace/miesiac_2025-12/repozytoria/zadanie_bash”...
+warning: Wygląda na to, że sklonowano puste repozytorium.
+2025-12-15 22:54:46 Start: archiwizacja zamknietych okresow.
+2025-12-15 22:54:46 GOTOWE.
+2025-12-15 22:54:46 Koniec skryptu. Kod wyjscia=0
